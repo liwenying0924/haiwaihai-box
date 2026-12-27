@@ -1,0 +1,6 @@
+{
+  "name": "libhaiwaihai.so",
+  "version": "0.2.0",
+  "description": "Mihomo proxy core NAPI bindings",
+  "types": "./Index.d.ts"
+}

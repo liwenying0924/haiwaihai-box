@@ -1,0 +1,15 @@
+export const version: () => Promise<string>;
+export const check: (config: string) => Promise<string>;
+export const start: (config: string, fd: number, path: string, physicalInterface: string, tunName: string, netId: number, network: string) => Promise<string>;
+export const stop: () => Promise<string>;
+export const stats: () => Promise<string>;
+export const control: (request: string) => Promise<string>;
+export const tunName: (fd: number) => string;
+export const interfaces: () => string;
+export const secureFile: (fd: number) => void;
+export const bindSocket: (fd: number, netId: number) => void;
+export const udsListen: (socketPath: string) => number;
+export const udsAcceptRead: (serverFd: number) => string;
+export const udsWriteClose: (clientFd: number, payload: string) => void;
+export const udsClose: (fd: number, socketPath?: string) => void;
+export const udsRequest: (socketPath: string, payload: string, timeoutMs: number) => Promise<string>;

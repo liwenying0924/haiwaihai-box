@@ -1,0 +1,99 @@
+{
+  "date": "2026-10-25",
+  "version": "0.3.0",
+  "target": "Huawei Mate XTs GRL-AL20 / HarmonyOS 7 / API 26 / arm64-v8a",
+  "singBox": "1.14.3",
+  "baselineCommit": "fb4171100698294c8a9663bd366e12a5197ab148",
+  "ohosGoCommit": "19667c7abfc332f848b5bd1f293e4aeb0e9991a9",
+  "hapPath": ".deps/releases/0.3.0/entry-default-signed.hap",
+  "hapSha256": "a8d5d99fb9c269dd52161eab6109cb87fc9837099f70f986a12f7eb6ed096562",
+  "hapBytes": 62231337,
+  "signed": true,
+  "deviceInstalled": true,
+  "hapContents": "arm64 core, bridge, C++ runtime, SBControl ABI, portable linkage and TLSDESC: PASS",
+  "hostTests": {
+    "goRace": "PASS: encrypted userspace peers over IPv4/IPv6/domain outer transport, inner IPv4/IPv6, protection denial, whitelist status and existing tests",
+    "profileLinks": "PASS: actual ETS parsing and SFM fragment name interoperability",
+    "profileStore": "PASS: actual ETS with mocked SDK filesystem; immutable revisions, stale-download conflict and rollback"
+  },
+  "device": {
+    "networkType": "蜂窝网络",
+    "tunName": "vpn-tun",
+    "ipv6DefaultRoute": true,
+    "originalProfileBytesPreserved": true,
+    "socketBindFailures": 0,
+    "wireGuard": {
+      "available": true,
+      "active": true,
+      "transport": "protected-client-udp",
+      "peers": [
+        {
+          "index": 1,
+          "lastHandshake": 1792891507,
+          "txBytes": 380,
+          "rxBytes": 252,
+          "endpointFamily": 4
+        }
+      ],
+      "dnsConfigured": true,
+      "dnsCovered": true,
+      "ipv4": true,
+      "ipv6": false,
+      "lastProbe": {
+        "updatedAt": 1792891525043,
+        "ok": true,
+        "summary": "加密通道与家庭 DNS 回包已确认",
+        "category": "dns-reply",
+        "dnsReply": true,
+        "rcode": 0
+      }
+    },
+    "networkProbes": "IPv4 网页：成功\nIPv6 网页：成功\nIPv4 DNS A：成功\nIPv6 DNS AAAA：已接管（配置返回空 AAAA）",
+    "householdBusinessAccess": {
+      "numericIP": true,
+      "domain": true,
+      "evidence": "User confirmed both originally failing destinations work on phone"
+    },
+    "reconnect": {
+      "oldIPv6RouteRemoved": true,
+      "newIPv6DefaultRoute": true,
+      "homeDnsAfterReconnect": true
+    },
+    "wireGuardAfterReconnect": {
+      "available": true,
+      "active": true,
+      "transport": "protected-client-udp",
+      "peers": [
+        {
+          "index": 1,
+          "lastHandshake": 1792891713,
+          "txBytes": 340,
+          "rxBytes": 220,
+          "endpointFamily": 4
+        }
+      ],
+      "dnsConfigured": true,
+      "dnsCovered": true,
+      "ipv4": true,
+      "ipv6": false,
+      "lastProbe": {
+        "updatedAt": 1792891717362,
+        "ok": true,
+        "summary": "加密通道与家庭 DNS 回包已确认",
+        "category": "dns-reply",
+        "dnsReply": true,
+        "rcode": 0
+      }
+    }
+  },
+  "pending": [
+    "QR scanner, import URI delivery and remote QR UI on device",
+    "Wi-Fi switching, lockscreen endurance, system background updates and widgets"
+  ],
+  "baselineV02": "build-verification-v02.json",
+  "finalState": {
+    "vpnConnected": true,
+    "originalProfileSelected": true,
+    "debugKeepAwake": false
+  }
+}
